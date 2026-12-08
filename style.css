@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+    background-color: #050505; /* Глубокий черный */
+    color: #00ff00; /* Классический зеленый */
+    font-family: 'Share Tech Mono', monospace; /* Терминальный шрифт */
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    box-sizing: border-box;
+    overflow-y: auto;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5); /* Легкое свечение */
+}
+
+.terminal {
+    max-width: 800px;
+    margin: 0 auto;
+    white-space: pre-wrap;
+    line-height: 1.5;
+    font-size: 18px;
+}
+
+.input-line {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.prompt {
+    margin-right: 10px;
+    color: #00ff00;
+}
+
+input[type="text"] {
+    background: transparent;
+    border: none;
+    color: #00ff00;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 18px;
+    outline: none;
+    flex-grow: 1;
+    text-shadow: 0 0 5px rgba(0, 255, 0, 0.5);
+}
+
+::selection {
+    background: #00ff00;
+    color: #000;
+}
